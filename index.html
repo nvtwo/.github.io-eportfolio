@@ -321,11 +321,6 @@ footer p{margin:2px 0}
             <li style="--c:var(--peach);--k:var(--peach-ink)">Wanted</li>
             <li style="--c:var(--grey);--k:var(--grey-ink)">Forum</li>
           </ul>
-          <div class="shots three">
-            <figure><div class="ph"><span>Add screenshot</span><img src="images/project1-1.png" alt="ShareHub screenshot: Home screen with six category cards" loading="lazy" onerror="this.remove()"></div><figcaption>Home</figcaption></figure>
-            <figure><div class="ph"><span>Add screenshot</span><img src="images/project1-2.png" alt="ShareHub screenshot: post form for adding a new item" loading="lazy" onerror="this.remove()"></div><figcaption>Post form</figcaption></figure>
-            <figure><div class="ph"><span>Add screenshot</span><img src="images/project1-3.png" alt="ShareHub screenshot: category history page listing posts" loading="lazy" onerror="this.remove()"></div><figcaption>History</figcaption></figure>
-          </div>
           <p class="flow-label">Six screens, plus a bottom sheet menu opened with the + button:</p>
           <ol class="flow">
             <li>Home</li><li>Choose type</li><li>Post form</li><li>Success</li><li>Category history</li><li>Post detail</li>
@@ -334,15 +329,59 @@ footer p{margin:2px 0}
           <a class="btn" href="https://github.com/YOUR-USERNAME/PROJECT-1-REPO" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
         </div>
       </article>
-
-      <article class="card soon">
-        <div class="body">
-          <span class="tag">Project 2 · Lab 5 + 2 screens + API + Sensors + Cloud</span>
-          <h3>Coming soon <span aria-hidden="true">✨</span></h3>
-          <p>Problem statement, video, GitHub link and lessons learned will be added here.</p>
-          <!-- When ready, copy the structure of the ShareHub card above and fill in the name, problem, lessons learned, video and GitHub link. -->
+    
+      <article class="card feature">
+        <div class="video">
+          <iframe src="https://www.youtube.com/embed/PROJECT-2-VIDEO-ID"
+            title="Project 2 (ShareHub) Video Stimulated Recall"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen></iframe>
         </div>
-      </article>
+        <div class="body">
+          <span class="tag">Project 2</span>
+          <h3>ShareHub</h3>
+
+          <ul class="cats" aria-label="ShareHub categories">
+          <li style="--c:var(--mint);--k:var(--mint-ink)">Free food</li>
+          <li style="--c:var(--blue);--k:var(--blue-ink)">Free non-food</li>
+          <li style="--c:var(--yellow);--k:var(--yellow-ink)">For sale</li>
+          <li style="--c:var(--lav);--k:var(--lav-ink)">Borrow</li>
+          <li style="--c:var(--peach);--k:var(--peach-ink)">Wanted</li>
+          <li style="--c:var(--grey);--k:var(--grey-ink)">Forum</li>
+        </ul>
+
+        <p class="flow-label">Expanded application screens:</p>
+          <ol class="flow">
+          <li>Login & Register</li>
+          <li>Home</li>
+          <li>Post Form</li>
+          <li>Category Listings</li>
+          <li>Post Detail</li>
+          <li>Search</li>
+          <li>Chat</li>
+          <li>Notifications</li>
+          <li>Profile</li>
+          </ol>
+
+          <p><strong>Technical Integration:</strong>
+          Room Database (Local Persistence), Firebase Firestore (Cloud Integration),
+          Retrofit with Nominatim REST API (External Data), and GPS Location
+          (Hardware Sensor). Haversine Formula is used to calculate distances
+          and sort nearby listings.</p>
+
+          <p class="reflect"><strong>Lessons learned:</strong>
+          I learned to integrate local and cloud databases, retrieve external
+          API data using Retrofit, and access GPS coordinates for
+          location-based features. This project improved my understanding
+          of data synchronization, ViewModel state management and mobile
+          hardware integration.</p>
+
+        <a class="btn" href="https://github.com/YOUR-USERNAME/PROJECT-2-REPO"
+      target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+      </div>
+    </article>
+
 
     </div>
   </div>
@@ -401,7 +440,7 @@ footer p{margin:2px 0}
     <p class="lead">All my source code is on GitHub.</p>
     <div class="repo-links">
       <!-- Replace each YOUR-USERNAME link with your real GitHub link -->
-      <a class="btn" href="https://github.com/YOUR-USERNAME/LABS-REPO" target="_blank" rel="noopener noreferrer">Lab folder (Labs 1–5)</a>
+      <a class="btn" href="https://github.com/nvtwo/.github.io-eportfolio/tree/main/labs" target="_blank" rel="noopener noreferrer">Lab folder (Labs 1–5)</a>
       <a class="btn" href="https://github.com/YOUR-USERNAME/PROJECT-1-REPO" target="_blank" rel="noopener noreferrer">Project 1: ShareHub</a>
       <a class="btn" href="https://github.com/YOUR-USERNAME/PROJECT-2-REPO" target="_blank" rel="noopener noreferrer">Project 2</a>
     </div>
